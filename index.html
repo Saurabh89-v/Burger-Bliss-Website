@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Bliss - Premium Burger Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="fixed w-full bg-black/90 backdrop-blur-sm z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e0d39275-b722-453e-b1e8-32b48f1d05f8.png" alt="Burger Bliss logo featuring a stylized burger icon with golden bun and red tomato" class="w-12 h-12 rounded-lg mr-3">
+                    <span class="text-2xl font-bold text-white">Burger <span class="text-orange-500">Bliss</span></span>
+                </div>
+
+                <!-- Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-white hover:text-orange-500">Home</a>
+                    <a href="#about" class="nav-link text-white hover:text-orange-500">About</a>
+                    <a href="#menu" class="nav-link text-white hover:text-orange-500">Menu</a>
+                    <a href="#feedback" class="nav-link text-white hover:text-orange-500">Feedback</a>
+                    <a href="#contact" class="nav-link text-white hover:text-orange-500">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-white text-2xl" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 bg-gray-800 rounded-lg p-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="#home" class="text-white hover:text-orange-500 py-2">Home</a>
+                    <a href="#about" class="text-white hover:text-orange-500 py-2">About</a>
+                    <a href="#menu" class="text-white hover:text-orange-500 py-2">Menu</a>
+                    <a href="#feedback" class="text-white hover:text-orange-500 py-2">Feedback</a>
+                    <a href="#contact" class="text-white hover:text-orange-500 py-2">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero min-h-screen flex items-center justify-center pt-20 bg-[url('https://images.rawpixel.com/image_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA2L3JtNjY2LWtuLWQtMDAxY2EuanBn.jpg')] bg-cover bg-center bg-no-repeat">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white">
+                Taste the <span class="text-orange-500">Bliss</span> in<br>Every Bite
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
+                Experience premium burgers crafted with the finest ingredients and served with passion.
+            </p>
+            <button class="btn-primary px-8 py-4 rounded-full text-white font-semibold text-lg">
+                Order Now
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-center mb-16">About Us</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c87262df-bca9-4e53-a12d-9558ac046ec2.png" alt="Modern burger restaurant interior with wooden tables, industrial lighting, and happy customers enjoying meals" class="rounded-2xl shadow-2xl">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold mb-6">Our Story</h3>
+                    <p class="text-gray-300 mb-6 text-lg">
+                        Founded in 2015, Burger Bliss has been serving the community with the most delicious and 
+                        innovative burgers. Our passion for quality ingredients and exceptional service has made 
+                        us a favorite among burger enthusiasts.
+                    </p>
+                    <p class="text-gray-300 mb-8 text-lg">
+                        We source locally whenever possible and always prioritize freshness and flavor in every 
+                        dish we create. Our chefs are constantly experimenting with new recipes to bring you 
+                        unique burger experiences.
+                    </p>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-orange-500">500+</div>
+                            <div class="text-gray-300">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-orange-500">50+</div>
+                            <div class="text-gray-300">Burger Varieties</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-orange-500">5</div>
+                            <div class="text-gray-300">Years Serving</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-center mb-16">Our Menu</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Burger 1 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8c2fa588-d9ab-4f50-a0ea-ed0cedba64aa.png" alt="Classic cheeseburger with melted cheddar, crisp lettuce, and special sauce on a sesame seed bun" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Classic Bliss</h3>
+                    <p class="text-gray-300 mb-4">Our signature beef patty with cheddar, lettuce, tomato, and special sauce</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$12.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger 2 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/30381097-97ad-4a2d-bd10-7afeeae1431a.png" alt="Double bacon burger with crispy bacon strips, barbecue sauce, and onion rings" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Bacon Deluxe</h3>
+                    <p class="text-gray-300 mb-4">Double patty with crispy bacon, BBQ sauce, and crispy onion rings</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$15.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger 3 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4c58e7da-8e91-49ff-8c5e-6b9eb4412e59.png" alt="Vegetarian burger with grilled portobello mushroom, avocado, and fresh greens" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Mushroom Magic</h3>
+                    <p class="text-gray-300 mb-4">Grilled portobello mushroom with avocado, arugula, and garlic aioli</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$13.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger 4 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/78b1b1ce-2f39-4e76-829c-b1196f00e8f0.png" alt="Spicy chicken burger with jalapenos, pepper jack cheese, and chipotle mayo" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Spicy Chicken</h3>
+                    <p class="text-gray-300 mb-4">Crispy chicken breast with jalapenos, pepper jack, and chipotle mayo</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$14.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger 5 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a36b00ec-53d1-47b0-a049-8c2ef2437ea6.png" alt="Gourmet burger with blue cheese, caramelized onions, and balsamic glaze" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Blue Cheese</h3>
+                    <p class="text-gray-300 mb-4">Premium beef with blue cheese, caramelized onions, and balsamic glaze</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$16.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Burger 6 -->
+                <div class="burger-card bg-gray-800 rounded-2xl p-6">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ad794d5-0431-4113-bf12-ad47e17450ae.png" alt="Breakfast burger with fried egg, hash brown, and maple syrup drizzle" class="w-full h-48 object-cover rounded-xl mb-4">
+                    <h3 class="text-2xl font-bold mb-2">Breakfast Burger</h3>
+                    <p class="text-gray-300 mb-4">Beef patty with fried egg, hash brown, and maple syrup drizzle</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-orange-500">$14.99</span>
+                        <button class="btn-primary px-6 py-2 rounded-full">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-center mb-16">Customer Feedback</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feedback-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ae6206e3-039a-4f4f-97bb-26af45e42fff.png" alt="Smiling female customer with dark hair enjoying her burger meal" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah Johnson</h4>
+                            <div class="flex text-orange-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">
+                        "The Classic Bliss burger is absolutely amazing! The flavors are perfectly balanced and the ingredients are always fresh. Best burger I've ever had!"
+                    </p>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5ec5b971-b932-496b-b096-ee28b7c28192.png" alt="Happy male customer with beard giving thumbs up for burger quality" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Mike Chen</h4>
+                            <div class="flex text-orange-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">
+                        "Burger Bliss never disappoints! The Bacon Deluxe is my go-to choice. The service is excellent and the atmosphere is always welcoming."
+                    </p>
+                </div>
+
+                <div class="feedback-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/90e331ab-4d51-4b0b-b0b5-385b72748901.png" alt="Young female customer smiling while holding a delicious looking burger" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Emily Rodriguez</h4>
+                            <div class="flex text-orange-500">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">
+                        "As a vegetarian, I love the Mushroom Magic burger! It's so flavorful and satisfying. The staff is always friendly and accommodating."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title text-4xl font-bold text-center mb-16">Contact Us</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Get in Touch</h3>
+                    <p class="text-gray-300 mb-8">
+                        Have questions or want to make a reservation? Fill out the form and we'll get back to you as soon as possible.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Address</h4>
+                                <p class="text-gray-300">123 Burger Street, Food District</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Phone</h4>
+                                <p class="text-gray-300">+1 (555) 123-BURG</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email</h4>
+                                <p class="text-gray-300">info@burgerbliss.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <form class="space-y-6" onsubmit="handleSubmit(event)">
+                        <div>
+                            <label class="block text-gray-300 mb-2">Name</label>
+                            <input type="text" class="contact-input w-full px-4 py-3 rounded-lg text-white" placeholder="Your Name" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-300 mb-2">Email</label>
+                            <input type="email" class="contact-input w-full px-4 py-3 rounded-lg text-white" placeholder="your@email.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-300 mb-2">Message</label>
+                            <textarea class="contact-input w-full px-4 py-3 rounded-lg text-white h-32" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full py-3 rounded-lg text-white font-semibold">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e1e7341a-ded5-4ee6-a41b-05166cee316d.png" alt="Burger Bliss logo small version for footer section" class="w-10 h-10 rounded-lg mr-2">
+                        <span class="text-xl font-bold text-white">Burger <span class="text-orange-500">Bliss</span></span>
+                    </div>
+                    <p class="text-gray-400">
+                        Serving the finest burgers since 2015. Quality ingredients, exceptional service.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-orange-500">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-orange-500">About</a></li>
+                        <li><a href="#menu" class="text-gray-400 hover:text-orange-500">Menu</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-orange-500">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Hours</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Monday - Friday: 11AM - 10PM</li>
+                        <li>Saturday: 11AM - 11PM</li>
+                        <li>Sunday: 12PM - 9PM</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500">
+                            <i class="fab fa-facebook-f text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500">
+                            <i class="fab fa-instagram text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500">
+                            <i class="fab fa-twitter text-white"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">© 2024 Burger Bliss. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
